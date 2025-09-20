@@ -1,0 +1,15 @@
+# Arquivos de configuração e credenciais
+/assets/auth/creds/
+/assets/auth/creds_backup/
+.env
+
+# Dependências
+/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
